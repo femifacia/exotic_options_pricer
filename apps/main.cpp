@@ -3,7 +3,8 @@
 
 int main()
 {
-    std::cout << "Hello, World!" << std::endl;
-    std::cout << "Version: " << version() << std::endl;
+    int x = 0;
+    std::cout << "Hello, World!" << "\n";
+    std::cout << "Version: " << pricer::version() << "\n";
     return 0;
 }
